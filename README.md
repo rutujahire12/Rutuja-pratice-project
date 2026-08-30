@@ -1,3 +1,3 @@
-# Rutuja-pratice-project
+Rutuja-pratice-project
 Author-Rtuja hiray
 hiray
