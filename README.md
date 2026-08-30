@@ -1,3 +1,4 @@
 # Rutuja-pratice-project
-Author-Rtuja hiray
-hiray
+Author-Rutuja hiray
+<br>
+This is my first git repository
